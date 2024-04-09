@@ -19,3 +19,14 @@ Käynnistyessään työasema lähettää kaikille lähiverkon koneille osoitetun
 
 Työasema saa asetukset käyttöönsä vain määräajaksi (lease time) joka vaihtelee puolesta tunnista useisiin vuorokausiin. Kun puole määräajasta on kulunut, työasema yrittää uusia saamansa asetukset lähettämällä DHCP Request- viestin. Jos palvelin vastaa siihen DHCP Acknowledgement - 
 viestillä asetusten käyttö voidaan jatkaa. Jos palvelimen asetuksia on muutettu, se vastaa **DHCP Not Acknowledgement** -viestillä. Silloin vanhojem asetusten käyttöä ei voi enää jatkaa ja asetusten haku alkaa alusta. Näin tehdään myös jos palvelimelta ei saada mitään viestiä.
+
+## DNS-palvelu
+Jokainen organisaatio vastaa omien palvelimiensa nimipalveluista. Yleisin nimipalvelu on Domain Name Service. Nimipalvelussa käyttäjä tietää palvelimen nimen ja kysyy sitä vastaavaa IP-osoitetta palvelimelta. Jos kysely koskee jokin toisen organisaation laitteita, kysely välitetään eteenpäin, esim.
+oman operaattorin nimipalvelimelle (Forwarder DNS), joka taas lähettää sen tarvittaessa eteenpäin.
+
+![DNSP PUU drawio](https://github.com/50904/Verkko/assets/156064167/d1ad473d-26cd-492c-be38-38cd095ba53a)
+
+Internetissä tietokoneiden nimet ovat hierarkkisia. Täydellisesti muodostettu nimi (Fully Qualified Domain Name, FQDN) on muotoa `kone.organisaatio.verkkotyyppi.`Arkisessa käytössä jätetään viimeinen piste pois koneen nimestä. Esim. Raseko web-palvelimet nimi olisi FQDN-muodossa`www.raseko.fi.` Monet organisaatiot eivät kuitenkaan ylläpidä julkista (internettiin näkyvää) nimipalvelua, vaan ovat ulkoistaneet sen omalla operaattorilleen. Todellisuudessa Rasekon web-palvelin ei ole Rasekon verkossa, vaan web-hotellin palvelimella. Sille on luoto
+
+
+
