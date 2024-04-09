@@ -55,7 +55,7 @@ Oktetilla tarkoitetaan 8 bitin muodostamaa kuviota (bit.pattern). Kyseessä on b
 00000000 | 00 |0
 
 Binääriluvut ovat 2:n potensseja, esim. `1011 0011` luetaan oikealta vasemmalle:
-1 x 2<sup>0<sup> + 1 X 2<sup>1<sup> + 0 x 2<sup>2</sup> + 0 X 2<sup>3<sup> + 1 x 2<sup>4<sup> + 1 X 2<sup>5<sup> + 0 X 2<sup>6<sup> + 1 x 2<sup>7<sup> = 1 + 2 + 0 + 16 + 32 + 128 = 179
+1 x 2<sup>0</sup> + 1 X 2<sup>1</sup> + 0 x 2<sup>2</sup> + 0 X 2<sup>3</sup> + 1 x 2<sup>4</sup> + 1 X 2<sup>5</sup> + 0 X 2<sup>6</sup> + 1 x 2<sup>7</sup> = 1 + 2 + 0 + 16 + 32 + 128 = 179
 
 1011 0011
 
