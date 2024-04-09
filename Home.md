@@ -25,8 +25,16 @@ Jokainen organisaatio vastaa omien palvelimiensa nimipalveluista. Yleisin nimipa
 oman operaattorin nimipalvelimelle (Forwarder DNS), joka taas lähettää sen tarvittaessa eteenpäin.
 
 ![DNSP PUU drawio](https://github.com/50904/Verkko/assets/156064167/d1ad473d-26cd-492c-be38-38cd095ba53a)
+Raseko yhtyy www. ja sähköposti
 
-Internetissä tietokoneiden nimet ovat hierarkkisia. Täydellisesti muodostettu nimi (Fully Qualified Domain Name, FQDN) on muotoa `kone.organisaatio.verkkotyyppi.`Arkisessa käytössä jätetään viimeinen piste pois koneen nimestä. Esim. Raseko web-palvelimet nimi olisi FQDN-muodossa`www.raseko.fi.` Monet organisaatiot eivät kuitenkaan ylläpidä julkista (internettiin näkyvää) nimipalvelua, vaan ovat ulkoistaneet sen omalla operaattorilleen. Todellisuudessa Rasekon web-palvelin ei ole Rasekon verkossa, vaan web-hotellin palvelimella. Sille on luoto alias Oikea nimi on
+Internetissä tietokoneiden nimet ovat hierarkkisia. Täydellisesti muodostettu nimi (Fully Qualified Domain Name, FQDN) on muotoa `kone.organisaatio.verkkotyyppi.`. Arkisessa käytössä jätetään viimeinen piste pois koneen nimestä. Esim. Raseko web-palvelimet nimi olisi FQDN-muodossa`www.raseko.fi.`. Monet organisaatiot eivät kuitenkaan ylläpidä julkista (internettiin näkyvää) nimipalvelua, vaan ovat ulkoistaneet sen omalla operaattorilleen. Todellisuudessa Rasekon web-palvelin ei ole Rasekon verkossa, vaan web-hotellin palvelimella. Sille on luoto alias Oikea nimi on `fi-rantala.seravo.com` jolle on luoto alias, jotta kone löytyy organisaation nimellä. Nykyisin nimien merkitys Internetissä on vähentynyt, koska koneet saavutetaan pääasiassa hakukoneiden, kuten Googlen, avulla. Organisaation sisäisessä käytössä nimipalvelinten rooli on edelleen ensiarvoisen tärkeä. Täsät syystä sisäverkko on yleensä kaksi DNS-nimipalvelinta.
+
+## WINS-palvelu
+Suuremmissa organisaatioissa saattaa olla useita reitittimen erottamia lähiverkkoja, joissa käytetään **NetBios**-nimiä. Ne ovat ei-hierarkkisia konenimiä. Tyypillinen esimerkki voisi olla SQL Server - tietokantapalvelimen instanssinimi. `\\SERVER1\SQLEXPRESS`. Nimiä vastaavia IP-osoitteita voi tallentaan **Windows Internet Name Services** -palvelimelle. Jos sellainen on käytössä DHCP-palvelin kertoo osoitteen työasemille.
+
+
+
+
 
 
 
