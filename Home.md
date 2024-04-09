@@ -59,9 +59,9 @@ Binääriluvut ovat 2:n potensseja, esim. `1011 0011` luetaan oikealta vasemmall
 
 osoite tai peite | 1. oktetti | 2. oktetti | 3. oktetti | 4. oktetti |
 |---|---|---|----|----|
-Desimaali osoite (dot notation) 179 | 123 | 65 | 100 |
+Desimaali osoite (dot notation) 179 | 123 | 65 | 100 
 Binääriosoite | 1011 0011 | 0111 1011 | 0100 0001 | 0110 0100 |
-Binäärimaski | 1111 1111 | 1111 1111 | 1111 1111 | 0000 0000 |
+Binäärimaski | 1111 1111 | 1111 1111 | 1111 1111 | 0000 0000 
 Desimaalimaski | 255 | 255 | 255 | 0 |
 
 
