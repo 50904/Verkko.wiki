@@ -2,6 +2,8 @@
 
 ![DIGI KAAVIO drawio](https://github.com/50904/Verkko/assets/156064167/b3950ffb-7900-4c9b-add9-73e8e3e995f7)
 
+Omakone on IPv6 eikä IPv4
+
 Kuvassa on kuvattu verkon ydinpalvelut yhden luokassa olevan koneen kannalta. Kone on Windows 11- käyttöjärjestelmää käyttää työasema. Kaaviossa on koneen TCP/IP-asetusten ikkuna ja siihen liittyvät palvelimet, joiden IP-osoitteet on saatu DHCP-palvelemilta.
 
 ## DHCP-palvelu
