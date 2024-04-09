@@ -34,7 +34,13 @@ Internetissä tietokoneiden nimet ovat hierarkkisia. Täydellisesti muodostettu 
 ## WINS-palvelu
 Suuremmissa organisaatioissa saattaa olla useita reitittimen erottamia lähiverkkoja, joissa käytetään **NetBios**-nimiä. Ne ovat ei-hierarkkisia konenimiä. Tyypillinen esimerkki voisi olla SQL Server - tietokantapalvelimen instanssinimi. `\\SERVER1\SQLEXPRESS`. Nimiä vastaavia IP-osoitteita voi tallentaan **Windows Internet Name Services** -palvelimelle. Jos sellainen on käytössä DHCP-palvelin kertoo osoitteen työasemille.
 
+## Reititys
+Koneen pailallisessa lähiverkossa käymä liikenne perustuu osoitteisiin eli ns. Mac-osoitteisiin (Media Access Control). Kun työasema haluaa muodostaa yhteyden palvelimeen sevitetään ensin, mitä IP-osoitetta palvelin käyttää. Yleensä tieto saadaan DNS-palvelimelta. Seuraavaksi selvitetään kuuluvatko työasema ja palvelin samaan lähiverkkoon. Se tehdään vertaamalla omaa IP-osoitetta ja maskia palvelimen IP-osoitteeseen. Jos verkko-osata molemmissa osoitteissa ovat samat, molemmat koneet kuuluvat samaan lähiverkkoon ja voivat keskustella suoraan keskenään.
 
+Esim. halutaan muodostaa yhteys tietokanatapalvelimeen `sql1.starasoft.intra`:
+
+1. Katsotaan omista IP-asetuksista DNS-palvelimen IP-osoite ja kysytään siltä palvelimen IP-osoitetta
+2. DNS-palvelin vastaa, että tietokantapalvelin löytyy IP-osoitteesta `192.168.253.10  
 
 
 
