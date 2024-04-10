@@ -30,3 +30,10 @@ Transport | Kuljetus | Pakettien muodostus, tarvittaessa kättelyt ja kuittaukse
 Internet | Internet | Verkkojen välinen tietoliikenne: reititys, priorisointi ja hallinta
 Link | Linkki | OSI:n siirtoyhteys ja fyysinen kerros yhdistettynä -> Ethernet
 
+OSI-mallin kerrokset kuitenkin löytyvät useimpien sovellusten protokollapinoja tutkittaessa, esim. suojattu web-liikenne
+Unicode, HTML, HTTPS ovat esitystapaan vaikuttavia määrityksiä, käyttäjien tunnistautumisessa taas käytetään vakiintuneita kirjastoja. 
+
+### Kuljetuskerros
+Kuljetuskerroksella valittavissa on kaksi eri protokollaa. TCP (Transmission Control Protocol) on tarkoitettu suurempien tietomäärien lähettämiseen. Siinä työasema ja palvelin suorittavat esin ns. kättelyn (hands shaking) jossa 
+molemmin puolin annetaan lupa datan lähettämiseen. Protokollassa on mekanismi kerrallaan lähetettävän datan maksimimäärästä sopimiseen ja saadun datan kuittaamiseksi vastaanotetuksi. Internetissä lähetetyt datapaketit voi vat tulla vastaanottajalle eri reittejä ja eri järjestyksessä kuin ne on lähetetty. Protokollaan käytettäessä ne saadaan alkuperäiseen järjestykseen ja kadonneet paketit pyydetään lähettämääm uudelleen.  
+
