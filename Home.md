@@ -115,3 +115,5 @@ Ykityisistä IP-osoitteista ei voi liikennöidä suoraan internettiin. Ykityinen
 TCP/IP-verkossa työasema muodostaa yhteyden palvelimeen IP-osoitteen ja palvelinsovelluksen käyttämän porttinumeron perusteella. Esim. HTTP- protokolla käyttää TCP-porttia 80, SQL Server TCP-porttia 1433 ja PostgreSQL TCP-porttia 5432.
 
 ![Socket](https://github.com/50904/Verkko/assets/156064167/bfd7949e-8d85-40c8-8df6-4dbadae05bd8)
+
+Kun työasema haluaa muodostaa yhteyden palvelimeen sen pitää etukäteen, mitä porttia pavelin sovellus käyttää (kuuntelee, listen) ja selvittää DNS-palvelimen kautta palvelimen IP-osoite. IP-osoite ja porttinumero yhdessä käytettävän kuljetustason protokollan kanssa muodostavat ns. socketin. Microsoft SQL Server:n tapauksessa kuljetustason protokollana on TCP (Transmission Control Protocol) ja porttinumerona oletuksena 1433. Yheyden muodostuksen yhteydessä työasema kertoo oman sockettinsa tiedot: IP-osoitteen ja porttinumeron. Työasema porttinumerot ovat dynaamisia. Porttinumeroksi ilmoitetaan jokin käyttämätön portti (>1024). Tästä palvelin tietää mihin IP-osoitteeseen ja TCP-porttiin vastaukset pitää lähettää.
