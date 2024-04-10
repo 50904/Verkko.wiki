@@ -119,10 +119,16 @@ TCP/IP-verkossa työasema muodostaa yhteyden palvelimeen IP-osoitteen ja palveli
 Kun työasema haluaa muodostaa yhteyden palvelimeen sen pitää etukäteen, mitä porttia pavelin sovellus käyttää (kuuntelee, listen) ja selvittää DNS-palvelimen kautta palvelimen IP-osoite. IP-osoite ja porttinumero yhdessä käytettävän kuljetustason protokollan kanssa muodostavat ns. socketin. Microsoft SQL Server:n tapauksessa kuljetustason protokollana on TCP (Transmission Control Protocol) ja porttinumerona oletuksena 1433. Yheyden muodostuksen yhteydessä työasema kertoo oman sockettinsa tiedot: IP-osoitteen ja porttinumeron. Työasema porttinumerot ovat dynaamisia. Porttinumeroksi ilmoitetaan jokin käyttämätön portti (>1024). Tästä palvelin tietää mihin IP-osoitteeseen ja TCP-porttiin vastaukset pitää lähettää.
 
 #NAPT-palvelu 
-Pienyrityksellä ja kotikäyttäjällä on yleensä vain yksi julkinen IP-osoite reitittimen internet-liitynnässä (WAN interface) ja tietokoneet käyttävät yksityisä IP-osoitteita. Liikenteen mahdollistamiseksi yksityisen IP-osoite pitää muuttaa julkiseksi ja internetistä tulevien paluupakettien osalta julkinen osoite takaisin yksityiseksi. Seuraava taulukko havainnollista asiaa. Luokan kone muodostaa yhteyden Rasekon web-palvelimeen:
+Pienyrityksellä ja kotikäyttäjällä on yleensä vain yksi julkinen IP-osoite reitittimen internet-liitynnässä (WAN interface) ja tietokoneet käyttävät yksityisä IP-osoitteita. Liikenteen mahdollistamiseksi yksityisen IP-osoite pitää muuttaa julkiseksi ja internetistä tulevien paluupakettien osalta julkinen osoite takaisin yksityiseksi. Seuraava taulukko havainnollista asiaa. Luokan 253 koneet muodostaa yhteyden Rasekon web-palvelimeen. Rasekon NAT-palvelimen käyttämä julkinen IP-osoite on 62.183.143.129.
 
 | Alkuperäinen lähettäjä | Alkuperäinen vastaanottaja | Muunnettu lähettäjä | Kommentti |
 |---|---|---|---|
 192.168.253.50:23482 | 135.181.140.230:447 | 62.183.143.129:50001 | Opettajan kone muodostaa yhteyden 
 192.168.253.62:14654 | 135.181.140.230:447 | 62.183.143.129:5000 | Opiskelijan kone muodostaa yhteyden samaan palvelimeen
 192.168.253.62:14655 | 13.33.243.70:447 | 62.183.143.129:50003 | Opiskelijan Kone muodostaa yhteyden Iltalehden web-palvelimeen
+
+Taulukon kirjanpidon avulla paluupaketit saadaan ohjattua oikeisiin sisäverkon yksityissin osoitteisiin.
+
+Tärkeimmät internetin ja sisäverkkojen palvelimet käyttävät TCP-protokollaa, joka on luotettava ns. yhteydellinen protokolla. Jotkut yksinkertaiset palvelut, kuten DNS käyttävät kevyempää yhteydetöntä UDP-protokollaa (User Datagram Protocol), joka on tarkoitettu lyhyiden viestien lähettämiseen. Myös UDP:ssa on käytettävissä 65 000 porttia.
+
+> : warning: Kaikki IP-sovellukset eivät käytä lainkaan porttinumeroita. Esim. **PING** (Packet Internet Gropher) perustuu ICMP-protokollaan (Internet Control Message Protocol), josta porttinumerot puuttuvat. Esim. jos kotona pingaa yhdeltä koneelta vaikkapa Rasekon web-palvelinta, vastaukset tulevat takaisin oikealle koneelle. Jos toinen kone pingaa samaa konetta, vastaukset lähetetään NAPT-palvelimesta takaisin ensimmäiselle pingaajalle. Pahimmassa tapauksessa ensimmäinen koneen palomuuri reagoi tähän estämällä PING-liikenteen.
