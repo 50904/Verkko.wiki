@@ -14,3 +14,19 @@ ISO:n OSI-malli (Open Systems Interconnection Reference Model) sunniteltiin alun
 3 | Network | Verkko | Miten reititys ja liikenteen priorisointi hoidetaan | Reititin
 2 | Datalink | Siirtoyhteys | Lähiverkkoliikenteen kehysten muodostus | Kytkin ja verkkokortit / tukiasemat
 1 | Physical | Fyysinen | Kaapelit, liittimet ja sähköiset arvot | Yleiskaapelointi (EN50173 standardi)
+
+Tietokoneen ohjelmiston avulla toimivia keroksia kutsutaan isäntäkerroksiksi (host layers) ja laitteiston avulla hoidettavista kerroksista 
+nimityksiä media ja medium layers. Kotoinen termi on rautataso ja rautakerrokset joiden toiminnot hoidetaan verkon aktiivilaitteiden ja kaapeleiden 
+avulla.
+
+## TCP/IP-malli
+TCP/IP-sovelluksissa ei ole tehty selkeää jakoa sovelluksen, esitystavan ja istunnon välillä, vaan ohjemoija saa ratkaista asiat haluamallaan tavalla.
+Käytännössä OSI-malli ajatukset näkyvät useimissa käytännön ratkaisuissa.
+
+| Numero | Englanti | Suomi | Tehtävät | 
+|---|---|---|---|
+Application | Sovellus | Kaikki sovellukseen liittyvät ohjelmistokomponentit
+Transport | Kuljetus | Pakettien muodostus, tarvittaessa kättelyt ja kuittaukset 
+Internet | Internet | Verkkojen välinen tietoliikenne: reititys, priorisointi ja hallinta
+Link | Linkki | OSI:n siirtoyhteys ja fyysinen kerros yhdistettynä -> Ethernet
+
