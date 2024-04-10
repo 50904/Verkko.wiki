@@ -121,7 +121,7 @@ Kun työasema haluaa muodostaa yhteyden palvelimeen sen pitää etukäteen, mit�
 #NAPT-palvelu 
 Pienyrityksellä ja kotikäyttäjällä on yleensä vain yksi julkinen IP-osoite reitittimen internet-liitynnässä (WAN interface) ja tietokoneet käyttävät yksityisä IP-osoitteita. Liikenteen mahdollistamiseksi yksityisen IP-osoite pitää muuttaa julkiseksi ja internetistä tulevien paluupakettien osalta julkinen osoite takaisin yksityiseksi. Seuraava taulukko havainnollista asiaa. Luokan kone muodostaa yhteyden Rasekon web-palvelimeen:
 
-| Alkuperäinen lähettäjä | Alkuperäinen vastaanottaja | Muunnettu lähettäjä | 
+| Alkuperäinen lähettäjä | Alkuperäinen vastaanottaja | Muunnettu lähettäjä | Kommentti |
 |---|---|---|---|
 192.168.253.50:23482 | 135.181.140.230:447 | 62.183.143.129:50001 | Opettajan kone muodostaa yhteyden 
 192.168.253.62:14654 | 135.181.140.230:447 | 62.183.143.129:5000 | Opiskelijan kone muodostaa yhteyden samaan palvelimeen
