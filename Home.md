@@ -100,3 +100,14 @@ Luokallisten osoitteiden ongelmana on joko liian suuri tai liian pieni konemää
 
 IP-osoite tarvitaan myös pelkälle verkolle ilman koneita. Se osoite, jossa koneosassa on pelkästään 0-bittejä on verkon osoite. Lisäksi tarvitaan yhteinen osoite verkon kaikille koneille. Sitä kutsutaan livitysosoitteeksi (broadcast). Osoite, jossa kaikki konebitit ovat 1-bittejä, on verkon levitysosoite. Esim. luokan vorkoss 192.168.253.0 on verkon osoite. 192.168.253.255 osoitteeseen lähetetty viesti menee verkon kaikille koneille. Tarkkaan ottaen tämä on ns suunnattu levitysviesti (direct broadcast). Yleislevitysviesti käytää osoitteena 255.255.255.255-osoitetta. Kun kone etsii DHCP-palvelinta se käyttää tätä osoitetta, koska sillä ei ole vielä mitään tietoja verkosta, jossa se on.
 
+### Julkiset ja yksityiset osoitteet
+Julkisilla IP-osoitteilla voi käyttää suoraan internet-liikenteessä. Käytettävät IP-osoitteet on ostettava ja rekisteröitävä. Koska julkisten IPv4 osoitteiden pelättiin loppuvan määriteltiin IPv6-standardi, jossa osoitteen pituus on 128 bittiä ja johon sisältyy suoraan MAC-osoite. Yksityisiä IP-osoitteita puolestaan ei voi käyttää internet-liikenteessä, eikä kukaan voi rekisteröidä niitä itselleen. Yksityiset IP-osoitteet eli ns. intranet- osoitteet ilmenevät seuraavasta taulukosta:
+
+| Luokka | osoite-alueet |
+|---|---|
+A | 10.0.0.0
+B | 172.16-31.0.0
+C | 192.168.0 - 255.0
+
+
+
