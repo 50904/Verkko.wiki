@@ -1,6 +1,6 @@
-# TCP/IP-verkon periaate
+# TCP/IP-verkon periaa
 
-![DIGI KAAVIO drawio](https://github.com/50904/Verkko/assets/156064167/b3950ffb-7900-4c9b-add9-73e8e3e995f7)
+![TCP IP verkko drawio 1](https://github.com/50904/Verkko/assets/156064167/40c9ae6f-c145-4f7d-961e-5d9cecb7afda)
 
 Omakone on IPv6 eikä IPv4
 
@@ -149,3 +149,4 @@ Taulukon kirjanpidon avulla paluupaketit saadaan ohjattua oikeisiin sisäverkon 
 Tärkeimmät internetin ja sisäverkkojen palvelimet käyttävät TCP-protokollaa, joka on luotettava ns. yhteydellinen protokolla. Jotkut yksinkertaiset palvelut, kuten DNS käyttävät kevyempää yhteydetöntä UDP-protokollaa (User Datagram Protocol), joka on tarkoitettu lyhyiden viestien lähettämiseen. Myös UDP:ssa on käytettävissä 65 000 porttia.
 
 > :warning: Kaikki IP-sovellukset eivät käytä lainkaan porttinumeroita. Esim. **PING** (Packet Internet Gropher) perustuu ICMP-protokollaan (Internet Control Message Protocol), josta porttinumerot puuttuvat. Esim. jos kotona pingaa yhdeltä koneelta vaikkapa Rasekon web-palvelinta, vastaukset tulevat takaisin oikealle koneelle. Jos toinen kone pingaa samaa konetta, vastaukset lähetetään NAPT-palvelimesta takaisin ensimmäiselle pingaajalle. Pahimmassa tapauksessa ensimmäinen koneen palomuuri reagoi tähän estämällä PING-liikenteen.
+
