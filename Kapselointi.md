@@ -73,3 +73,8 @@ Windows-koneissa oletus on 128. Seuraavan tason protokolla on mumerokoodi, joka 
 Ping-komentoa käytettäessä se olisi **ICMP** (Internet Control Message Protocol).
 
 ## TCP-segmentti
+
+![draw io_9GFVeocAGf](https://github.com/50904/Verkko/assets/156064167/399c99e2-3e72-48b1-aac6-0eaa1efcb8a2)
+
+
+
