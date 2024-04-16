@@ -38,3 +38,15 @@ Kuljetuskerroksella valittavissa on kaksi eri protokollaa. TCP (Transmission Con
 molemmin puolin annetaan lupa datan lähettämiseen. Protokollassa on mekanismi kerrallaan lähetettävän datan maksimimäärästä sopimiseen ja saadun datan kuittaamiseksi vastaanotetuksi. Internetissä lähetetyt datapaketit voivat tulla vastaanottajalle eri reittejä ja eri järjestyksessä kuin ne on lähetetty. Protokollaan käytettäessä ne saadaan alkuperäiseen järjestykseen ja kadonneet paketit pyydetään lähettämääm uudelleen.  
 
 Kun halutaan lähettää lyhyitä viestejä, joiden perillemenoa ei tarvitse varmistaa, käytetään **UDP**-protokollaa (User Datagram Protocol). Se on ns. yhteydetön protokolla, jossa datan lähettämisestä ei sovita erikseen. Se vain lähetetään vastaanottajalle. Myöskään mitään kuittausmekanismeja tai pakettien uudelleen järjestämistä ei tehdä. DNS-palvelin on esimekki tätä protokollaa käyttävästä sovelluksesta. Lähetetään lyhyitä kysymyksiä ja saadaan lyhyitä vastauksia.
+
+# Kapselointi
+Verkkokeskeisten (Network Centric) sovellusten suunnitteluun ja ohjelmointiin liittyy olennaisesti kapselointi (encapsulation). Siinä sovelluksen
+datasiirtoon osallistuvat komponentit käsittelevät ainoastaan omaan toimiintaansa liittyviä tietoja lukematta tai muuttamatta kaikkea siirrettävää dataa.
+TCP/IP-mallin mukainen kapselointi kuvataan yleensä seuraavasti:
+
+![draw io_P9f8O6xxRA](https://github.com/50904/Verkko/assets/156064167/aca6d1e4-c92e-466b-ac18-7927b99dff39)
+
+Sovellus haluaa lähettää dataa. Kuljetuskerrokset protokolla lisää dataan omat tietovirran pilkkomiseen ja tiedon perillemenon varmistamiseen liittyvät 
+tiedot. Verkkokerroksen protokolla lisää tarvittavat loogiset (IP) osoitteet ja muut verkkojen välisen tietoliikenteen edellyttämät tiedot.
+Lähiverkkoliikennettä varten verkkokortti lisää tähän tarvittavat fyysisesti (MAC) osoitteet ja muut lähiverkon kannalta olennaiset tiedot.
+
