@@ -50,3 +50,6 @@ Sovellus haluaa lähettää dataa. Kuljetuskerrokset protokolla lisää dataan o
 tiedot. Verkkokerroksen protokolla lisää tarvittavat loogiset (IP) osoitteet ja muut verkkojen välisen tietoliikenteen edellyttämät tiedot.
 Lähiverkkoliikennettä varten verkkokortti lisää tähän tarvittavat fyysisesti (MAC) osoitteet ja muut lähiverkon kannalta olennaiset tiedot.
 
+Kunkin kerroksen lisäämiä tietoja kutsutaan otsakkeiksi (header). Yleistermiä puhutaan yleisesti paketeista (packet) tai käytetään lyhennettä **PDU**
+(Protocol Data Unit). TCP/IP-maailmassa Ethernet-verkkokortin pakettia kutsutaan kehykseksi (frame), IP-pakettia IP-tietosähkeeksi (IP datagram). TCP-pakettia kutsutaan segmentiksi (segment) ja UDP-PAKETTIA UDP-tietosähkeeksi (UDP datagram).
+
