@@ -69,7 +69,7 @@ Ethernet-kehys alkaa ns. tahdistuskuviolla, jonka tarkoituksena on kertoa, että
 IP-tietosähkeessä tärkeimpiä tietoja ovat vastaanottajan ja lähettäjän loogiset (IP) osoitteet. Internetin luonteesta johtuen paketit voivat saapua perille eri järjestyksessä kuin ne on lähetetty. Tästä syystä paketit on numeroitu, jolloin ne voidaan järjestää oikeaan järjestykseen vastaanottopäässä.
 Pitkissä datasiirroissa saatetaan joutua pilkkomaan dataa pienempiin yksiköihin matkan varrella. Reitittimet huolehtivat tästä.
 Lippujen avulla ilmoitetaan pilkkomisesta ja lähettäjä voi myös kieltää sen lippujen avulla. **TTL** (Time To Live) määrittelee kuinka monen reittimen yli paketti saa kulkea. Tämä mekanismi estää virheellisen osoitteen omaavien pakettien loputtoman kiertämisen internetin reittimien välillä.
-Windows-koneissa oletus on 128.
+Windows-koneissa oletus on 128. Seuraavan tason protokolla on mumerokoodi, joka kertoo, mitä IP-datagrammi kuljetta sisällään. Yleensä se on TCP tai UDP. 
+Ping-komentoa käytettäessä se olisi **ICMP** (Internet Control Message Protocol).
 
 ## TCP-segmentti
-
