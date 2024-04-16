@@ -1,4 +1,4 @@
-# TCP/IP-verkon periaa
+# TCP/IP-verkon periaate
 
 ![ApplicationFrameHost_6WJJyKfVaA](https://github.com/50904/Verkko/assets/156064167/45b84e64-97d1-4faa-91d0-e71e09472044)
 
