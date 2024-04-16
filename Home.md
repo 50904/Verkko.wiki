@@ -111,11 +111,16 @@ Esim. pienin mahdollinen verkko sisältää kaksi konetta tai laitetta, verkon o
 Kuvan linkkiverkko yhdistää kodin tai pienyrityksen verkon operaattorin verkkoon. Verkon osoite on `83.124.66.4`, ensimmäinen koneen (operaattorin reitittimien liitynnän) osoite `83.124.66.5` ja oman reittimen WAN-liitynnän (Wide Area Network -> internet) IP-osoite `83.124.66.6`. Linkkiverkon
 broadcast-osoite on `83.124.66.7`: Linkkiverkon laitteiden käyttämä maski on `/30`, joka olisi desimaalimuodossa `255.255.255.252`.
 
-Konemäärältä pieniä C-luokan verkkoja voidaan yhdistää maskia muuttamalla suuremmiksi verkoiksi. Yhidtäminen pitää aina aloittaa ensimmäisestä 
+Konemäärältään pieniä C-luokan verkkoja voidaan yhdistää maskia muuttamalla suuremmiksi verkoiksi. Yhidtäminen pitää aina aloittaa ensimmäisestä 
 verkosta, jotta se onnistuu. Kuvassa on yhdistetty C-luokan osoitesarjat `192.168.0.0` ja `192.168.1.0` toisiinsa käyttämällä 23 bitin verkkopeitteitä
 `23`, joka olisis desimaalimuodossa `255.255.254.0`.
 
 ![draw io_yX9zdUL1dK](https://github.com/50904/Verkko/assets/156064167/a4365900-416e-454a-a328-9490430c5789)
+
+Yhistetyn verkon ensimmäinen käyttökelpoinen osoite on `192.168.0.1` ja se on perinteisellä tavalla annettu reittimen lähiverkkoliitynnän (LAN-interface)
+osoitteeksi. Viimeinen käyttökelpoinen osoite on `192.168.1.254`. Verkon osoite on `192.168.0.0 ja broadcast-osoite `192.168.1.255`
+> :warning: Jotkin järjestelmät eivät osaa käyttää C-luokan alkuperäisiä broadcast-osoitteita. Esim. `192.168.0.225` on täysin laillinen osoite, mutta
+vanhoissa Windows-koneissa saa virheilmoituksen, jos koneelle antaa tämän osoitteen.
 
 ### Julkiset ja yksityiset osoitteet
 Julkisilla IP-osoitteilla voi käyttää suoraan internet-liikenteessä. Käytettävät IP-osoitteet on ostettava ja rekisteröitävä. Koska julkisten IPv4 osoitteiden pelättiin loppuvan määriteltiin IPv6-standardi, jossa osoitteen pituus on 128 bittiä ja johon sisältyy suoraan MAC-osoite. Yksityisiä IP-osoitteita puolestaan ei voi käyttää internet-liikenteessä, eikä kukaan voi rekisteröidä niitä itselleen. Yksityiset IP-osoitteet eli ns. intranet- osoitteet ilmenevät seuraavasta taulukosta:
