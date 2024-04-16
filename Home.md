@@ -2,6 +2,7 @@
 
 ![9aCxQV3AR3](https://github.com/50904/Verkko/assets/156064167/3f99c9f1-583b-41fe-bb50-a06bad0c3fac)
 
+
 ![TCP IP verkko drawio 1](https://github.com/50904/Verkko/assets/156064167/40c9ae6f-c145-4f7d-961e-5d9cecb7afda)
 
 Omakone on IPv6 eikä IPv4
