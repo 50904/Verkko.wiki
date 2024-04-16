@@ -122,6 +122,11 @@ osoitteeksi. Viimeinen käyttökelpoinen osoite on `192.168.1.254`. Verkon osoit
 > :warning: Jotkin järjestelmät eivät osaa käyttää C-luokan alkuperäisiä broadcast-osoitteita. Esim. `192.168.0.225` on täysin laillinen osoite, mutta
 vanhoissa Windows-koneissa saa virheilmoituksen, jos koneelle antaa tämän osoitteen.
 
+Yhistämiskelpoisten verkkojen määrittäminen pitää aina aloittaa ensimmäisestä verkosta, jotta tiedetään mitkä verkot ovat keskenään yhdistettävissä.
+Seuraavassa kaaviossa on c-luokan intranet-sarjojen yhdistämissuunitelma:
+
+![ApplicationFrameHost_MIDTwjYL58](https://github.com/50904/Verkko/assets/156064167/f0f5d54e-31e6-477e-b910-ae455233b652)
+
 ### Julkiset ja yksityiset osoitteet
 Julkisilla IP-osoitteilla voi käyttää suoraan internet-liikenteessä. Käytettävät IP-osoitteet on ostettava ja rekisteröitävä. Koska julkisten IPv4 osoitteiden pelättiin loppuvan määriteltiin IPv6-standardi, jossa osoitteen pituus on 128 bittiä ja johon sisältyy suoraan MAC-osoite. Yksityisiä IP-osoitteita puolestaan ei voi käyttää internet-liikenteessä, eikä kukaan voi rekisteröidä niitä itselleen. Yksityiset IP-osoitteet eli ns. intranet- osoitteet ilmenevät seuraavasta taulukosta:
 
