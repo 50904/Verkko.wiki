@@ -57,7 +57,19 @@ Kun data tulee vastaanottavalle laitteelle, verkkokortti lukee Ethernet-kehyksen
 
 ## Ethernet kehys
 
+![draw io_Czxac0f1BQ](https://github.com/50904/Verkko/assets/156064167/79fe05ed-a045-4663-a8bc-5b71939fd0cd)
+
+Ethernet-kehys alkaa ns. tahdistuskuviolla, jonka tarkoituksena on kertoa, että kyseessä on kokonainen kehyksen alku, eikä esim. viallinen kehys. Siinä on vuorotellen 1- ja 0-bittejä tietty määrä. Seuraava tieto on vastaanottavan koneen fyysinen osoite. Ethernetissä tämä MAC-osoite on 48 bittiä pitkä.
+24 ensimmäistä bittiä on valmistajatunnus ja loput verkkokortin 24 bittiä sarjanumero. Esitystapana heksadesimaalinumerot. DSAP ja SSAP ovat numerokoodeja, jotka kertovat mitä verkkokerroksen protokollaa Ethernet-kehys kuljettaa. Nykysin se on lähes poikkeuksetta IP-protokolla. Nykyaikana DSAP ja SSAP sisältävät saman numeron.
+
 ## IP-datagrammi
+
+![draw io_AjrOHnbBig](https://github.com/50904/Verkko/assets/156064167/d266431c-3ac0-40ec-8d8d-d69295adfa67)
+
+IP-tietosähkeessä tärkeimpiä tietoja ovat vastaanottajan ja lähettäjän loogiset (IP) osoitteet. Internetin luonteesta johtuen paketit voivat saapua perille eri järjestyksessä kuin ne on lähetetty. Tästä syystä paketit on numeroitu, jolloin ne voidaan järjestää oikeaan järjestykseen vastaanottopäässä.
+Pitkissä datasiirroissa saatetaan joutua pilkkomaan dataa pienempiin yksiköihin matkan varrella. Reitittimet huolehtivat tästä.
+Lippujen avulla ilmoitetaan pilkkomisesta ja lähettäjä voi myös kieltää sen lippujen avulla. **TTL** (Time To Live) määrittelee kuinka monen reittimen yli paketti saa kulkea. Tämä mekanismi estää virheellisen osoitteen omaavien pakettien loputtoman kiertämisen internetin reittimien välillä.
+Windows-koneissa oletus on 128.
 
 ## TCP-segmentti
 
