@@ -85,7 +85,7 @@ Desimaalimaski | 255 | 255 | 255 | 0 |
 
 Osoite tai peite | 1. oktetti | 2.oktetti | 3.oktetti | 4.oktetti
 
-|---|---|---|---|---|
+|---|---|---|---|
 
 Desimaali osoite (dot notation | 179 | 123 | 65 | 100
 
