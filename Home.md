@@ -92,13 +92,9 @@ Alunperin IP-osoitteiden yhteydessä ei käytetty makseja lainkaan (Class based 
 | Luokka | Mistä - Mihin | Konemäärä / verkko |
 |---|---|---|
 A | 1.0.0.0 - 127.255.255.255 | 16 milj.
-
 B | 128.0.0.0 - 191.255.255.255 | 65 534
-
 C | 192.0.0.0 - 223.255.255.255 | 254
-
 D | 224.0.0.0 - 239.255.255.255 | Ryhmäosoitteet (multicast)
-
 E | 240.0.0.0 - 254.255.255.255 | Kokeilut ja protokollakehitys
 
 Luokallisten osoitteiden ongelmana on joko liian suuri tai liian pieni konemäärä verkkoa kohden. Tästä syystä siirryttiin käyttämään erillistä maskia joka mahdollistaa vapaan verkko- ja koneosan muodostaminen. Menetelmään viitataan usein termillä CIDR (Classless Inter Domain Routing).
