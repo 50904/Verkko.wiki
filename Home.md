@@ -1,11 +1,10 @@
 # TCP/IP-verkon periaa
 
-![9aCxQV3AR3](https://github.com/50904/Verkko/assets/156064167/3f99c9f1-583b-41fe-bb50-a06bad0c3fac)
+![ApplicationFrameHost_6WJJyKfVaA](https://github.com/50904/Verkko/assets/156064167/45b84e64-97d1-4faa-91d0-e71e09472044)
 
 
 ![TCP IP verkko drawio 1](https://github.com/50904/Verkko/assets/156064167/40c9ae6f-c145-4f7d-961e-5d9cecb7afda)
 
-Omakone on IPv6 eikä IPv4
 
 Kuvassa on kuvattu verkon ydinpalvelut yhden luokassa olevan koneen kannalta. Kone on Windows 11- käyttöjärjestelmää käyttää työasema. Kaaviossa on koneen TCP/IP-asetusten ikkuna ja siihen liittyvät palvelimet, joiden IP-osoitteet on saatu DHCP-palvelemilta.
 
