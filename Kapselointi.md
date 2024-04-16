@@ -76,6 +76,6 @@ Ping-komentoa käytettäessä se olisi **ICMP** (Internet Control Message Protoc
 
 ![draw io_9GFVeocAGf](https://github.com/50904/Verkko/assets/156064167/399c99e2-3e72-48b1-aac6-0eaa1efcb8a2)
 
-Porttinumeroiden perusteella kerrotaan mille sovellukselle data on menossa. Pakettinumerolla (segmenttinumerolla) hallitaan kuljetuskerroksen tasolla
-datavirran pilkkomista lähetysyksiköihin, jotka reitityksessä voivat tulla välillä hitaammin ja välillä nopeamiin perille. Tästä syystä järjestys voi muuttua. Kuittausella kerrotaan, että suurin sallittu datamäärä on otettu vastaan ja lisää saa lähettää. Ikkunakoon (Window size) avulla ilmoitetaan lähettäjälle kuinka paljon dataa pystytään sillä hetkellä ottamaan vastaan ja käsittelemään. Lipuilla ilmoitetaan erilaisia asioita, jotka liittyvät yhteyden avaamiseen ja sulkemiseen. 
+Porttinumeroiden perusteella kerrotaan, mille sovellukselle data on menossa. Pakettinumerolla (segmenttinumerolla) hallitaan kuljetuskerroksen tasolla
+datavirran pilkkomista lähetysyksiköihin, jotka reitityksessä voivat tulla välillä hitaammin ja välillä nopeamiin perille. Tästä syystä pakettien järjestys voi muuttua. Kuittausella kerrotaan, että suurin sallittu datamäärä on otettu vastaan ja lisää saa lähettää. Ikkunakoon (Window size) avulla ilmoitetaan lähettäjälle kuinka paljon dataa pystytään sillä hetkellä ottamaan vastaan ja käsittelemään. Lipuilla ilmoitetaan erilaisia asioita, jotka liittyvät yhteyden avaamiseen ja sulkemiseen. 
 
