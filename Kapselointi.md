@@ -53,8 +53,7 @@ Lähiverkkoliikennettä varten verkkokortti lisää tähän tarvittavat fyysises
 Kunkin kerroksen lisäämiä tietoja kutsutaan otsakkeiksi (header). Yleistermiä puhutaan yleisesti paketeista (packet) tai käytetään lyhennettä **PDU**
 (Protocol Data Unit). TCP/IP-maailmassa Ethernet-verkkokortin pakettia kutsutaan kehykseksi (frame), IP-pakettia IP-tietosähkeeksi (IP datagram). TCP-pakettia kutsutaan segmentiksi (segment) ja UDP-PAKETTIA UDP-tietosähkeeksi (UDP datagram).
 
-Kun data tulee vastaanottavalle laitteelle, verkkokortti lukee Ethernet-kehyksen tiedot, ja poistaa siihen liittyvät otsakkeet. Verkkokerroksen ohjelmisto
-lukee IP-otsakkeet ja poistaa ne. TCP- tai UDP-ohjelmisto lukee ja poistaa kuljetuskerroksen otsakkeet. Varsinainen sovellus käsittelee jäljelle jääneen datan.
+Kun data tulee vastaanottavalle laitteelle, verkkokortti lukee Ethernet-kehyksen tiedot, ja poistaa siihen liittyvät otsakkeet. Verkkokerroksen ohjelmisto lukee IP-otsakkeet ja poistaa ne. TCP- tai UDP-ohjelmisto lukee ja poistaa kuljetuskerroksen otsakkeet. Varsinainen sovellus käsittelee jäljelle jääneen datan.
 
 ## Ethernet kehys
 
