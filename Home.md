@@ -5,7 +5,6 @@
 
 ![TCP IP verkko drawio 1](https://github.com/50904/Verkko/assets/156064167/40c9ae6f-c145-4f7d-961e-5d9cecb7afda)
 
-Oma kone: 192.168.253.1
 
 Kuvassa on kuvattu verkon ydinpalvelut yhden luokassa olevan koneen kannalta. Kone on Windows 11- käyttöjärjestelmää käyttää työasema. Kaaviossa on koneen TCP/IP-asetusten ikkuna ja siihen liittyvät palvelimet, joiden IP-osoitteet on saatu DHCP-palvelemilta.
 
